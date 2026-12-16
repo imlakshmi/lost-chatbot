@@ -97,7 +97,7 @@ function answer(text) {
     }
     askDetails();
   } else if (waitingFor === "details") {
-    report.details = (text.toLowerCase() === "no") ? "" : text;
+    report.details = (text.toLowerCase() === "no" || text.startsWith("No more details")) ? "" : text;
     finish();
   } else if (waitingFor === "again") {
     chat.innerHTML = "";
@@ -106,7 +106,8 @@ function answer(text) {
 }
 
 function askDetails() {
-  ask("Any other details? (brand, stickers, what is inside) Do not type phone or ID numbers. Type no if none.", "details");
+  ask("Last step: any other details? (brand, stickers, what is inside) Do not type phone or ID numbers.\nType them and press Send, or click the button to save your report.", "details", ["No more details, save my report"]);
+  userText.focus();
 }
 
 function finish() {
@@ -237,6 +238,12 @@ typeBox.addEventListener("submit", function (event) {
   if (["photo", "confirm", "again"].includes(waitingFor)) return;
   answer(userText.value);
   userText.value = "";
+});
+
+// Start over at any time. Saved reports are kept.
+document.getElementById("newBtn").addEventListener("click", function () {
+  chat.innerHTML = "";
+  start();
 });
 
 document.getElementById("clearBtn").addEventListener("click", function () {

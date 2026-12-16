@@ -70,6 +70,18 @@ main {
   color: white;
   cursor: pointer;
 }
+.new {
+  display: block;
+  margin: 0 auto 12px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 1px solid #0c8599;
+  border-radius: 8px;
+  background: white;
+  color: #0c8599;
+  cursor: pointer;
+}
+.new:hover { background: #e3fafc; }
 .small {
   display: block;
   margin: 0 auto;
