@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost and Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Lost and Found</h1>
+    <p>Lost something or found something? Tell our AI chatbot. It will look for possible matches.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <div id="chat"></div>
+      <div id="choices"></div>
+      <form id="typeBox">
+        <input id="userText" type="text" placeholder="Type your answer here..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+      <input id="photoInput" type="file" accept="image/*" hidden>
+    </section>
+    <button id="clearBtn" class="small">Delete all saved reports on this computer</button>
+  </main>
+
+  <footer>Made by: YOUR NAME. Matches are only suggestions. The college office must check before any item is returned. Do not type phone numbers or ID numbers.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

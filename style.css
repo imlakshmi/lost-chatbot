@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  color: #222;
+}
+header {
+  background: #0c8599;
+  color: white;
+  text-align: center;
+  padding: 24px 12px;
+}
+header h1 { margin: 0 0 8px; }
+main {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+#chat {
+  height: 420px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.msg {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  line-height: 1.4;
+  white-space: pre-line;
+}
+.bot { background: #e3fafc; align-self: flex-start; }
+.user { background: #0c8599; color: white; align-self: flex-end; }
+.msg img { max-width: 180px; border-radius: 8px; display: block; }
+.match { background: #fff9db; border: 1px solid #fcc419; align-self: flex-start; }
+#choices { margin-top: 10px; }
+#choices button {
+  margin: 4px;
+  padding: 8px 14px;
+  border: 1px solid #0c8599;
+  border-radius: 20px;
+  background: white;
+  color: #0c8599;
+  font-size: 15px;
+  cursor: pointer;
+}
+#choices button:hover { background: #e3fafc; }
+#typeBox { display: flex; gap: 8px; margin-top: 10px; }
+#userText {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+#typeBox button {
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #0c8599;
+  color: white;
+  cursor: pointer;
+}
+.small {
+  display: block;
+  margin: 0 auto;
+  background: none;
+  border: none;
+  color: #868e96;
+  text-decoration: underline;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
